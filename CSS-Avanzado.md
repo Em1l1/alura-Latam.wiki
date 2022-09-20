@@ -1,4 +1,4 @@
-Selectores avanzados CSS
+## Selectores avanzados CSS
 
 - Selector `>` , para acceder a los hijos de determinado elemento. Por ejemplo, para acceder todos los `p` dentro del `main`:
 
